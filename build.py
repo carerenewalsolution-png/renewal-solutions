@@ -16,7 +16,7 @@ import re
 import shutil
 from datetime import date
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site"
@@ -920,6 +920,9 @@ Allow: /
 Sitemap: {SITE_URL}/sitemap.xml
 '''
     write_file("robots.txt", robots)
+
+    domain = urlparse(SITE_URL).netloc
+    write_file("CNAME", f"{domain}\n")
 
     llms = f'''# {BRAND}
 > Independent appliance repair service for ACs, washing machines, refrigerators and microwave ovens in Delhi NCR. Diagnosis first, estimate after diagnosis, written quote on arrival before work starts.

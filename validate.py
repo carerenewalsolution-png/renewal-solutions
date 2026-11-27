@@ -230,10 +230,16 @@ def main() -> int:
     if contact_ready == prelaunch:
         problems.append("PRELAUNCH.md state does not match configured contact details")
 
-    for name in ("robots.txt", "sitemap.xml", "llms.txt", "assets/css/site.css", "assets/js/site.js", "assets/favicon.svg"):
+    for name in ("robots.txt", "sitemap.xml", "llms.txt", "CNAME", "assets/css/site.css", "assets/js/site.js", "assets/favicon.svg"):
         checks += 1
         if not (SITE / name).exists():
             problems.append(f"missing asset: {name}")
+
+    expected_cname = urlparse(CONFIG.get("site_url", "")).netloc
+    if expected_cname:
+        cname = (SITE / "CNAME").read_text(encoding="utf-8").strip()
+        if cname != expected_cname:
+            problems.append(f"CNAME is '{cname}', expected '{expected_cname}'")
 
     sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
     locs = re.findall(r"<loc>(.*?)</loc>", sitemap)
