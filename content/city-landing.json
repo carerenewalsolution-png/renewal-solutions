@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "noida",
+    "h1": "AC, washer, fridge or microwave fault in Noida? Call now.",
+    "sub": "Tell us your sector, society and what the appliance is doing. We explain the diagnosis, give an estimate after diagnosis and provide a written quote on arrival before work starts.",
+    "answer": "Renewal Solution takes appliance repair enquiries across Noida for four appliance types: air conditioners, washing machines, refrigerators and microwave ovens. Call or WhatsApp with your sector, society and the symptom you noticed. A technician diagnoses the actual cause before recommending parts or work. You receive an estimate after diagnosis and a written quote on arrival; work starts only after you approve it. Noida homes often run ACs for long summer hours, washing machines through the monsoon and refrigerators alongside inverter or generator backup. That makes a clear fault description useful: note any error code, when the problem started and whether it followed a power switch. We are an independent service provider and are not authorised by any appliance manufacturer.",
+    "call_checklist": [
+      "Appliance type: AC, washing machine, refrigerator or microwave oven",
+      "Brand or model, if you know it",
+      "The symptom, sound or error code shown",
+      "Your Noida sector, society or landmark",
+      "Whether an adult will be present for diagnosis and approval"
+    ],
+    "why_call": [
+      { "title": "One call, no portal", "text": "Describe the fault directly. There is no app or booking form to complete before you speak to someone." },
+      { "title": "Diagnosis before parts", "text": "We check the cause first. The estimate follows diagnosis, not a guessed price shown online." },
+      { "title": "You stay in control", "text": "The written quote is given on arrival and work begins only after you approve it." }
+    ],
+    "extra_faqs": [
+      { "q": "What should I say first when I call from Noida?", "a": "Start with the appliance type and the symptom. Add the brand or model if you know it, your sector and society, and any error code. That gives the technician a clear starting point for diagnosis." },
+      { "q": "Can I send a photo on WhatsApp instead of calling?", "a": "Yes. Photos of the display, error code, leakage point or model label can help. They do not replace an in-person diagnosis, and nothing is sent until you press send in WhatsApp." },
+      { "q": "Do you cover my Noida sector?", "a": "We accept enquiries across Noida. Include your sector, society name or a landmark in the call or WhatsApp message so coverage and access can be confirmed." }
+    ]
+  },
+  {
+    "slug": "gurugram",
+    "h1": "AC, washer, fridge or microwave fault in Gurugram? Call now.",
+    "sub": "Gurugram and Gurgaon are the same city. Share your sector, society, tower and the fault. Diagnosis comes first, then an estimate and a written quote on arrival.",
+    "answer": "Renewal Solution takes appliance repair enquiries in Gurugram, also called Gurgaon, for air conditioners, washing machines, refrigerators and microwave ovens. Call or WhatsApp with your sector, society, tower and the fault you observed. A technician diagnoses the cause before any part is recommended. You receive an estimate after diagnosis and a written quote on arrival; work begins only after you approve it. Many Gurugram homes are high-rise apartments with gate-pass rules, and upper-floor outdoor units can have reduced airflow. Hard water also affects washing machine valves and drain paths. Include those details in your message so the visit can be planned. We are an independent provider and are not authorised by any appliance manufacturer.",
+    "call_checklist": [
+      "Whether you call it Gurugram or Gurgaon, plus your sector",
+      "Society name, tower and any gate-pass requirement",
+      "Appliance type and brand or model, if known",
+      "The symptom, sound or error code shown",
+      "Whether an adult will be present for diagnosis and approval"
+    ],
+    "why_call": [
+      { "title": "One call, no portal", "text": "Speak to someone about the fault instead of filling in a long form before you know what happens next." },
+      { "title": "Diagnosis before parts", "text": "The cause is checked first. An estimate follows diagnosis and is confirmed in writing on arrival." },
+      { "title": "Society-ready details", "text": "Tower and gate-pass information in your enquiry helps the visit reach the right address without confusion." }
+    ],
+    "extra_faqs": [
+      { "q": "Do you use the name Gurugram or Gurgaon?", "a": "Both names refer to the same city. Use whichever you know and add your sector, society and landmark so the address is clear." },
+      { "q": "What if my AC is in an upper-floor flat?", "a": "Mention the floor and where the outdoor unit is fitted. Reduced airflow around an enclosed balcony can affect cooling, and the technician will check it during diagnosis." },
+      { "q": "Can I send a photo of the error code on WhatsApp?", "a": "Yes. A photo of the display or model label can help, but diagnosis still happens in person. Nothing is sent until you press send in WhatsApp." }
+    ]
+  },
+  {
+    "slug": "faridabad",
+    "h1": "AC, washer, fridge or microwave fault in Faridabad? Call now.",
+    "sub": "Older colony or sector apartment, tell us where you are and what the appliance is doing. We diagnose first, then give an estimate and a written quote on arrival.",
+    "answer": "Renewal Solution accepts appliance repair enquiries across Faridabad for air conditioners, washing machines, refrigerators and microwave ovens. Call or WhatsApp with your sector, colony or landmark and describe the symptom. Diagnosis comes before any parts list. A technician checks the actual cause, explains the finding and provides an estimate after diagnosis with a written quote on arrival. Work starts only after you approve it. Faridabad homes range from older colonies to newer sector apartments, and dust, water pressure and power conditions differ by locality. Mention recent tripping, low pressure or dust buildup when you enquire. We are an independent service provider and are not authorised by any appliance manufacturer.",
+    "call_checklist": [
+      "Your sector, colony, cross-street or landmark",
+      "Appliance type and brand or model, if known",
+      "The symptom, sound or error code shown",
+      "Any recent power cut, tripping or low water pressure",
+      "Whether an adult will be present for diagnosis and approval"
+    ],
+    "why_call": [
+      { "title": "One call, no portal", "text": "Explain the fault in your own words. There is no app to install before you can ask a question." },
+      { "title": "Local conditions considered", "text": "Dust, hard water and voltage behaviour can change how a fault appears. Tell us what you have noticed." },
+      { "title": "Approval before work", "text": "The written quote is given on arrival. Nothing starts until you agree to the recommended work." }
+    ],
+    "extra_faqs": [
+      { "q": "My sector number sounds similar to another area. What should I mention?", "a": "Add your colony, landmark or cross-street along with the sector number. That helps avoid confusion between similarly named parts of Faridabad." },
+      { "q": "Does dust affect AC repairs in Faridabad?", "a": "Dust can clog filters and coils and reduce airflow. Mention how often filters are cleaned and whether the outdoor unit runs. The technician checks these during diagnosis." },
+      { "q": "Can I send a photo of the fault on WhatsApp?", "a": "Yes. Photos of the display, error code, leakage point or model label can help, but they do not replace an in-person diagnosis. Nothing is sent until you press send." }
+    ]
+  },
+  {
+    "slug": "ghaziabad",
+    "h1": "AC, washer, fridge or microwave fault in Ghaziabad? Call now.",
+    "sub": "Indirapuram, Vaishali, Raj Nagar Extension or nearby: share your locality and the fault. Diagnosis first, estimate after diagnosis, written quote on arrival.",
+    "answer": "Renewal Solution takes appliance repair enquiries across Ghaziabad for air conditioners, washing machines, refrigerators and microwave ovens. Call or WhatsApp with your locality, society or tower and explain what the appliance is doing. A technician diagnoses the fault before recommending parts. You get an estimate after diagnosis and a written quote on arrival; work begins only after you approve it. Ghaziabad households in areas such as Indirapuram, Vaishali and Raj Nagar Extension often deal with long summer cooling loads, voltage fluctuation and hard water. Tell us if the fault started after a power cut or inverter switch. We are an independent provider and are not authorised by any appliance manufacturer.",
+    "call_checklist": [
+      "Your locality, society, tower and any entry rule",
+      "Appliance type and brand or model, if known",
+      "The symptom, sound or error code shown",
+      "Whether the fault followed a power cut or inverter switch",
+      "Whether an adult will be present for diagnosis and approval"
+    ],
+    "why_call": [
+      { "title": "One call, no portal", "text": "Talk through the fault straight away rather than completing a form before you know what will happen." },
+      { "title": "Power-related clues welcomed", "text": "Voltage changes and inverter switching can affect controls. Mention when the problem began." },
+      { "title": "Written quote on arrival", "text": "You see the recommended work in writing before it starts and decide whether to approve it." }
+    ],
+    "extra_faqs": [
+      { "q": "What should I mention if the fault started after a power cut?", "a": "Say when the power event happened, whether the appliance tripped and whether you use an inverter or generator. Those details help the technician check capacitors, controls and start components." },
+      { "q": "Do you promise a fixed arrival time in Ghaziabad?", "a": "No. This site does not promise a specific arrival time. When you enquire, we explain the diagnosis and quote process and confirm what is possible for your location and fault." },
+      { "q": "Can I send a photo of the error code on WhatsApp?", "a": "Yes. A photo of the display or model label can help, but it does not replace diagnosis in person. Nothing is sent until you press send in WhatsApp." }
+    ]
+  }
+]

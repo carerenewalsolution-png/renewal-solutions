@@ -1,0 +1,19 @@
+# Renewal Solution — robots.txt
+# Search and AI-search crawlers are explicitly allowed. The wildcard rule also
+# allows other crawlers; change that only after a licensing decision.
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://renewalsolution.in/sitemap.xml

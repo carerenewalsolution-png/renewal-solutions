@@ -1,0 +1,14 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local-only uploads and unrelated working notes
+GMB photos/
+20-tenant-test-pack*.md
+appliance_repair_website_idea*.md

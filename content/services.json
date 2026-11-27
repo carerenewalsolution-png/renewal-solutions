@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "ac-repair",
+    "name": "AC Repair & Maintenance",
+    "short_name": "AC Repair",
+    "icon": "ac",
+    "h1": "AC Repair & Maintenance in Delhi NCR",
+    "title": "AC Repair & Maintenance in Delhi NCR | Renewal Solution",
+    "meta": "AC repair and maintenance for split and window units in Delhi NCR. Tell us the fault, get an estimate after diagnosis and a written quote on arrival before work starts. Call or WhatsApp.",
+    "answer": "AC repair in Delhi NCR covers diagnosis of cooling loss, water leakage from the indoor unit, weak airflow, unusual noise, frequent on/off cycling and faulty controls in split and window air conditioners. A technician checks filters, indoor and outdoor coils, drain lines, fan motors, capacitors, thermostats and refrigerant lines before recommending work. You receive an estimate after diagnosis and a written quote on arrival; work starts only after you approve it. Regular filter cleaning and a pre-summer service reduce dust-related problems in NCR conditions.",
+    "intro": [
+      "An air conditioner that blows warm air, drips water or trips repeatedly is rarely fixed by guesswork. The cause can be a blocked drain, a dirty coil, a weak capacitor, a fan fault, a sensor problem or a refrigerant leak. Our AC service starts with diagnosis, not a parts list.",
+      "We handle split and window units in homes across Delhi NCR. When you call or send a WhatsApp message, describe the model and the symptom. After diagnosis we explain what we found, share a written quote on arrival and wait for your approval before starting work."
+    ],
+    "symptoms": [
+      { "title": "Not cooling or blowing warm air", "text": "Could involve filters, coils, refrigerant levels, compressor or a control fault. Diagnosis comes before any part recommendation." },
+      { "title": "Water dripping from the indoor unit", "text": "Usually linked to a blocked drain line, slope issue or a dirty evaporator coil. Ignoring it can damage walls and ceilings." },
+      { "title": "Weak airflow or noisy operation", "text": "Dust buildup, a blocked vent, a fan motor issue or loose mounting can all reduce airflow and add noise." },
+      { "title": "Unit switches on and off repeatedly", "text": "Short cycling can point to thermostat placement, an electrical fault, low refrigerant or an oversized unit." },
+      { "title": "Remote or panel not responding", "text": "May be a remote battery issue, a receiver fault or a control board problem. We check the simple causes first." }
+    ],
+    "work": [
+      { "title": "Cooling and airflow diagnosis", "text": "Check filters, vents, indoor and outdoor coils, fan operation and temperature difference across the unit." },
+      { "title": "Drain and leakage checks", "text": "Inspect the drain tray, drain pipe and coil condition, then clear blockages where that is the confirmed cause." },
+      { "title": "Electrical and component checks", "text": "Test capacitors, contactors, motor behaviour and control response. High-voltage work is handled with the power isolated." },
+      { "title": "Refrigerant line inspection", "text": "Look for signs of leakage and pressure-related symptoms. Any refrigerant work is explained in the written quote before it is done." },
+      { "title": "Preventive maintenance", "text": "Clean filters and coils, check mounting and vibration, and advise a seasonal service schedule based on usage." }
+    ],
+    "maintenance": [
+      "Clean the indoor filters every two to four weeks during heavy summer use.",
+      "Keep the outdoor unit clear of leaves, dust and enclosed spaces with poor airflow.",
+      "Close doors and windows while the AC runs so the unit does not cool outside air.",
+      "If water appears indoors, switch the unit off and enquire before using it again.",
+      "Book a service before the summer season rather than waiting for a breakdown."
+    ],
+    "faqs": [
+      { "q": "Why is my AC not cooling even though it runs?", "a": "Common causes include clogged filters, dirty coils, blocked airflow, a weak capacitor, a fan fault or low refrigerant. A technician checks these in order so the actual cause is treated. You get an estimate after diagnosis and a written quote on arrival before work begins." },
+      { "q": "Is gas charging always needed when cooling drops?", "a": "No. Reduced cooling often comes from dirty filters, coils or airflow problems. Refrigerant work is considered only after those checks and a leak inspection. Any recommended refrigerant work is explained in writing before it is carried out." },
+      { "q": "How often should an AC be serviced in Delhi NCR?", "a": "For regular household use, clean filters every two to four weeks in summer and arrange a full service before the hot season. Dust, long running hours and poor outdoor airflow make pre-season maintenance more useful in NCR than waiting for a failure." },
+      { "q": "Can I use the AC while water drips indoors?", "a": "It is safer to switch it off and enquire. Water can come from a blocked drain or a dirty coil and may damage ceilings, paint or electrical fittings if the unit keeps running." }
+    ]
+  },
+  {
+    "slug": "washing-machine-repair",
+    "name": "Washing Machine Repair",
+    "short_name": "Washing Machine Repair",
+    "icon": "washer",
+    "h1": "Washing Machine Repair in Delhi NCR",
+    "title": "Washing Machine Repair in Delhi NCR | Renewal Solution",
+    "meta": "Washing machine repair for front-load and top-load machines in Delhi NCR. Not spinning, not draining or showing an error? Get an estimate after diagnosis and a written quote on arrival.",
+    "answer": "Washing machine repair covers faults such as not spinning, not draining, not filling with water, excessive vibration, door lock errors and error codes on front-load and top-load machines. A technician checks the drain hose and filter, inlet supply, door interlock, motor and capacitor, belts, sensors and control panel before recommending work. You receive an estimate after diagnosis and a written quote on arrival; work starts only after you approve it. Cleaning the drain filter and avoiding overloaded drums prevent many common breakdowns.",
+    "intro": [
+      "A washing machine that stops mid-cycle, refuses to spin or leaves water in the drum interrupts the whole household. The visible symptom rarely identifies the faulty part: a blocked drain filter, a door interlock, an inlet valve or an unbalanced load can all look similar.",
+      "We repair front-load and top-load washing machines across Delhi NCR. Share the brand, model and error code when you call or message us. After diagnosis we explain the cause, provide a written quote on arrival and begin only once you approve the work."
+    ],
+    "symptoms": [
+      { "title": "Won't spin or spin slowly", "text": "Can relate to an unbalanced load, drain restriction, motor capacitor, belt or a safety interlock. We test the sequence before replacing parts." },
+      { "title": "Water not draining", "text": "A blocked drain filter, kinked hose or pump fault is common. We check the simple causes first and explain what is needed." },
+      { "title": "Not filling or filling slowly", "text": "Inlet valve, water pressure, hose filters or a control fault may be involved. We verify supply before suspecting the machine." },
+      { "title": "Vibration, noise or movement", "text": "Uneven flooring, transport bolts, worn shock absorbers or an overloaded drum can cause harsh movement." },
+      { "title": "Door will not open or latch", "text": "On front-load machines this often relates to the door interlock or water left in the drum. The safety system should not be bypassed." }
+    ],
+    "work": [
+      { "title": "Drain and filter inspection", "text": "Check the drain hose, pump filter and flow path, then clear a confirmed blockage safely." },
+      { "title": "Fill and water supply checks", "text": "Test inlet valves, hose screens and incoming pressure to separate a machine fault from a supply issue." },
+      { "title": "Spin system checks", "text": "Inspect motor, capacitor, belt and drum movement. We explain whether the issue is mechanical, electrical or load-related." },
+      { "title": "Door and safety interlocks", "text": "Test the door lock circuit and safety switches without defeating the interlock." },
+      { "title": "Error code diagnosis", "text": "Read the displayed code as a clue, then verify it against observed behaviour before recommending a repair." }
+    ],
+    "maintenance": [
+      "Clean the drain filter every one to three months, depending on usage and water quality.",
+      "Use the correct amount of detergent; excess foam can affect draining and rinsing.",
+      "Leave the door slightly open after a cycle so the drum and seal can dry.",
+      "Avoid overloading, and redistribute heavy items before starting a spin cycle.",
+      "Check that the machine is level and that hoses are not kinked or trapped."
+    ],
+    "faqs": [
+      { "q": "Why is my washing machine not spinning?", "a": "An unbalanced load, blocked drain, door interlock fault, motor capacitor or belt problem can stop the spin cycle. A technician checks these in sequence. We share an estimate after diagnosis and a written quote on arrival before starting the repair." },
+      { "q": "How often should the drain filter be cleaned?", "a": "For a typical household machine, every one to three months is a useful interval. Hard water, lint and small items in pockets can block the filter sooner. If water remains in the drum, check the filter before assuming the pump has failed." },
+      { "q": "Can I ignore a washing machine error code?", "a": "Repeated codes usually mean the machine has detected a fault. Continuing to run it can worsen damage or leave water in the drum. Note the code, stop the cycle and include it in your call or WhatsApp message." },
+      { "q": "Do you repair both front-load and top-load machines?", "a": "Yes. Tell us which type you have, along with the brand and model, when you enquire. The diagnosis approach differs, so this detail helps us prepare for the visit." }
+    ]
+  },
+  {
+    "slug": "refrigerator-repair",
+    "name": "Refrigerator Repair",
+    "short_name": "Refrigerator Repair",
+    "icon": "fridge",
+    "h1": "Refrigerator Repair in Delhi NCR",
+    "title": "Refrigerator Repair in Delhi NCR | Renewal Solution",
+    "meta": "Refrigerator repair for homes in Delhi NCR. Not cooling, freezer warm, water inside or compressor clicking? Estimate after diagnosis and a written quote on arrival.",
+    "answer": "Refrigerator repair addresses a fridge that is not cooling, a warm freezer, water pooling inside, frequent compressor clicking, poor door sealing or excessive frost. Technicians check temperature settings, airflow, condenser coils, door gaskets, fans, thermostats, defrost components and signs of refrigerant leakage before recommending work. You get an estimate after diagnosis and a written quote on arrival, and work begins only after approval. Moving food to a cooler and keeping the door closed during diagnosis helps protect contents while the fault is checked.",
+    "intro": [
+      "A refrigerator that warms up puts food at risk, so quick, careful diagnosis matters. The cause might be a blocked vent, a dirty condenser coil, a worn door gasket, a fan failure, a thermostat fault or a defrost problem. Replacing parts without checking these can waste time and money.",
+      "We repair household refrigerators across Delhi NCR. Tell us what you observe, including temperature readings if you have them. After diagnosis we explain the findings, provide a written quote on arrival and wait for your go-ahead before any work starts."
+    ],
+    "symptoms": [
+      { "title": "Fridge section not cold enough", "text": "Check airflow, vents, door sealing and settings first. A fan or thermostat fault may also be involved." },
+      { "title": "Freezer not freezing or over-frosted", "text": "Could relate to door seals, defrost components or airflow blockage. Heavy frost is a useful diagnostic sign." },
+      { "title": "Water inside or under the fridge", "text": "A blocked defrost drain, damaged gasket or condensation issue may be responsible. We trace the source before suggesting work." },
+      { "title": "Compressor clicks or runs continuously", "text": "Start relay, thermostat, airflow or refrigerant issues can produce these symptoms. Continuous running also needs a safety check." },
+      { "title": "Door does not seal properly", "text": "A worn gasket or misaligned door lets warm air in. We check the seal and hinge alignment as part of diagnosis." }
+    ],
+    "work": [
+      { "title": "Temperature and airflow checks", "text": "Measure performance, inspect vents and check that air can circulate around food and between compartments." },
+      { "title": "Condenser and coil inspection", "text": "Clean dust buildup on accessible condenser coils and check for obvious restrictions around the unit." },
+      { "title": "Door seal and hinge checks", "text": "Test the gasket and alignment, since a poor seal can mimic an internal fault." },
+      { "title": "Fan, thermostat and defrost checks", "text": "Test internal fans, temperature controls and defrost behaviour before recommending component work." },
+      { "title": "Leak and refrigerant inspection", "text": "Look for signs of refrigerant loss. Any refrigerant-related work is explained in the written quote before it is performed." }
+    ],
+    "maintenance": [
+      "Keep vents clear inside and leave space around the refrigerator for airflow.",
+      "Clean accessible condenser coils when dust builds up, especially in dusty seasons.",
+      "Check the door gasket by closing the door on a thin paper strip; it should resist being pulled out.",
+      "Avoid blocking fans with large containers or overfilling shelves.",
+      "If cooling fails, move perishables elsewhere and keep the door closed while you arrange diagnosis."
+    ],
+    "faqs": [
+      { "q": "Why is my refrigerator not cooling suddenly?", "a": "Start with settings, blocked vents, a door that does not seal and dirty condenser coils. Fan, thermostat, defrost or refrigerant faults are also possible. A technician checks these in order. We give an estimate after diagnosis and a written quote on arrival before work starts." },
+      { "q": "Should I keep food in a fridge that is not cooling?", "a": "Move perishables to a working refrigerator or a cooler while the fault is checked. Keep the door closed as much as possible. Food safety depends on temperature, so do not rely on appearance or smell alone." },
+      { "q": "What causes water inside a refrigerator?", "a": "A blocked defrost drain, poor door seal, condensation or a drainage issue can leave water inside or underneath. The location of the water helps identify the cause, so mention it in your enquiry." },
+      { "q": "Is a clicking compressor normal?", "a": "An occasional click when the compressor cycles is common. Repeated clicking without cooling can indicate an electrical or refrigerant-related fault and should be diagnosed rather than delayed." }
+    ]
+  },
+  {
+    "slug": "microwave-oven-repair",
+    "name": "Microwave Oven Repair",
+    "short_name": "Microwave Repair",
+    "icon": "microwave",
+    "h1": "Microwave Oven Repair in Delhi NCR",
+    "title": "Microwave Oven Repair in Delhi NCR | Renewal Solution",
+    "meta": "Microwave oven repair in Delhi NCR. Not heating, turntable stopped, display dead or sparking? Estimate after diagnosis and a written quote on arrival.",
+    "answer": "Microwave oven repair covers failure to heat, a turntable that stops, an unresponsive display, door interlock faults, sparking and control panel problems in household microwave ovens. A technician checks the power supply, fuse, door switches, turntable motor, controls and heating system. Microwaves contain high-voltage components, so internal inspection should be left to a trained technician. You receive an estimate after diagnosis and a written quote on arrival; work starts only after you approve it.",
+    "intro": [
+      "A microwave that runs but does not heat, sparks or refuses to start needs careful handling. Inside the cabinet are high-voltage components that can remain dangerous after the unit is unplugged. Do not open the casing yourself.",
+      "We repair household microwave ovens across Delhi NCR. Describe the symptom and the model when you call or send a WhatsApp message. After diagnosis we explain what is wrong, give a written quote on arrival and start only with your approval."
+    ],
+    "symptoms": [
+      { "title": "Runs but does not heat", "text": "Could involve the heating system, control board or door switch circuit. Internal testing is needed before any part is blamed." },
+      { "title": "Turntable not rotating", "text": "A stopped turntable can be a motor, coupler or guide issue. Food may heat unevenly until it is checked." },
+      { "title": "Display or buttons not working", "text": "May be a fuse, supply, control panel or keypad fault. We check power and controls before opening the cabinet." },
+      { "title": "Sparking or burning smell", "text": "Stop using the oven immediately. Metal, damaged waveguide cover or food debris can cause arcing; a technician should inspect it." },
+      { "title": "Door will not close or latch", "text": "Door alignment and interlock switches are safety-critical. Do not bypass the interlock to run the oven." }
+    ],
+    "work": [
+      { "title": "Power and control checks", "text": "Verify the socket, fuse and control response before internal testing." },
+      { "title": "Door interlock testing", "text": "Check that the oven cannot run with the door open. Safety interlocks are never bypassed." },
+      { "title": "Turntable and cavity inspection", "text": "Check the motor, coupler, roller guide, waveguide cover and cavity condition for obvious causes of uneven heating or arcing." },
+      { "title": "Heating system diagnosis", "text": "Only a trained technician should test high-voltage heating components. Findings are explained in the written quote." },
+      { "title": "Safe-use advice", "text": "Explain which containers and cleaning practices reduce arcing and residue buildup." }
+    ],
+    "maintenance": [
+      "Use only microwave-safe containers; never put metal, foil or ordinary plastic inside.",
+      "Wipe spills promptly and keep the waveguide cover clean and undamaged.",
+      "Do not run the microwave empty, as this can damage the heating system.",
+      "Leave space around the oven for ventilation and keep the door seal clean.",
+      "Stop using the oven if you see sparks or smell burning, and arrange a diagnosis."
+    ],
+    "faqs": [
+      { "q": "Why is my microwave not heating?", "a": "A microwave can run without heating because of a control fault, door switch problem or a failed heating component. These checks involve high voltage and should be done by a trained technician. We diagnose first, then share an estimate and a written quote on arrival." },
+      { "q": "Is it safe to use a microwave that sparks?", "a": "No. Stop using it immediately. Metal, food residue or a damaged waveguide cover can cause arcing. Unplug the oven if safe to do so and arrange a diagnosis rather than continuing to run it." },
+      { "q": "Can I open and repair a microwave myself?", "a": "We do not recommend it. Microwave ovens contain high-voltage components that can hold a dangerous charge even when unplugged. Internal inspection and testing should be left to a trained technician." },
+      { "q": "Why does food heat unevenly?", "a": "A stopped turntable, dirty waveguide cover, incorrect container or uneven placement can cause cold spots. Check the simple causes first; if the turntable is not moving, include that detail in your enquiry." }
+    ]
+  }
+]
