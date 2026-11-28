@@ -39,6 +39,8 @@ FORBIDDEN = [
     "#1 ",
 ]
 FLAGGED_PHONE = ["09315481933", "9315481933"]
+WA_ICON_MARKER = "M17.472 14.382c"
+OLD_WA_ICON_MARKER = "M20.5 3.5A11.8"
 
 
 class Audit(HTMLParser):
@@ -157,6 +159,10 @@ def main() -> int:
         if contact_ready:
             if "tel:" not in raw or "wa.me/" not in raw:
                 problems.append(f"{rel}: contact links missing despite configured numbers")
+            if WA_ICON_MARKER not in raw:
+                problems.append(f"{rel}: WhatsApp icon is not the official brand glyph")
+            if OLD_WA_ICON_MARKER in raw:
+                problems.append(f"{rel}: old hand-drawn WhatsApp icon still present")
         elif "aria-disabled=\"true\"" not in raw:
             problems.append(f"{rel}: contact buttons are not disabled before launch")
 
@@ -257,7 +263,7 @@ def main() -> int:
         for p in problems:
             print(f" - {p}")
         return 1
-    print("PASS — structure, links, schema, sitemap and copy gates OK.")
+    print("PASS — structure, links, icon, schema, sitemap and copy gates OK.")
     return 0
 
 
